@@ -1,0 +1,56 @@
+{
+  "seed": 20261228,
+  "fictional_only": true,
+  "daily_rows": 83880,
+  "days": 699,
+  "stores": 5,
+  "products": 24,
+  "categories": 6,
+  "reporting_period": "Jan–Nov 2026 vs Jan–Nov 2025",
+  "sales_cents": 326018540,
+  "gross_profit_cents": 100718017,
+  "gross_margin": 0.30893340298990357,
+  "prior_sales_cents": 295531179,
+  "yoy_growth": 0.10316123362401637,
+  "target_sales_cents": 311785377,
+  "target_attainment": 1.0456505149053221,
+  "promotion_share": 0.12043031356437582,
+  "stockout_rate": 0.02120758483033932,
+  "fill_rate": 0.9878065539953101,
+  "lost_units": 8429,
+  "lost_sales_cents": 3293745,
+  "waste_cost_cents": 8280715,
+  "forecast_actual_units": 159800,
+  "rolling_wmape": 0.08182728410513142,
+  "seasonal_wmape": 0.0869712140175219,
+  "rolling_bias": -0.021827284105131413,
+  "seasonal_bias": -0.06399249061326659,
+  "worst_store_category": [
+    "Valley Fresh",
+    "Produce",
+    1066,
+    25025,
+    354760
+  ],
+  "top_store": [
+    "Halifax Central",
+    82378578,
+    9.81
+  ],
+  "export_rows": {
+    "stores.csv": 5,
+    "categories.csv": 6,
+    "products.csv": 24,
+    "monthly_sales.csv": 2640,
+    "monthly_inventory.csv": 2640,
+    "forecast_holdout.csv": 360,
+    "store_scorecard.csv": 5
+  },
+  "power_bi": {
+    "pages": 4,
+    "visuals": 51,
+    "tables": 8,
+    "relationships": 11,
+    "measures": 40
+  }
+}

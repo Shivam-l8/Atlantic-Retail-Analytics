@@ -1,0 +1,7 @@
+category_id,category,perishable
+1,Produce,1
+2,Dairy,1
+3,Bakery,1
+4,Pantry,0
+5,Frozen,0
+6,Household,0

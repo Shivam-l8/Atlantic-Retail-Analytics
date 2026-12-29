@@ -1,0 +1,25 @@
+product_id,category_id,product,list_price_cents
+1,1,Bananas · 1kg,199
+2,1,Apples · 1kg,499
+3,1,Tomatoes · 500g,349
+4,1,Salad mix,449
+5,2,Milk · 2L,529
+6,2,Yogurt · 750g,449
+7,2,Cheese · 400g,699
+8,2,Eggs · dozen,429
+9,3,Whole wheat bread,329
+10,3,Bagels · 6 pack,449
+11,3,Muffins · 6 pack,599
+12,3,Dinner rolls,399
+13,4,Pasta · 900g,329
+14,4,Rice · 2kg,749
+15,4,Canned tomatoes,199
+16,4,Cereal · 500g,549
+17,5,Frozen berries · 600g,699
+18,5,Frozen vegetables · 750g,399
+19,5,Frozen pizza,699
+20,5,Ice cream · 1.5L,649
+21,6,Dish soap · 1L,449
+22,6,Paper towels · 6 roll,999
+23,6,Laundry detergent · 1.8L,1299
+24,6,All-purpose cleaner,499

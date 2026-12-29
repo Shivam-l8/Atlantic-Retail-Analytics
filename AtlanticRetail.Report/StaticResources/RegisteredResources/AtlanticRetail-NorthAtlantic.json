@@ -1,0 +1,14 @@
+{
+  "name": "North Atlantic Retail",
+  "dataColors": [
+    "#087F87",
+    "#C28B37",
+    "#627895",
+    "#D55D62",
+    "#555DA6",
+    "#72B5A4"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#142C44",
+  "tableAccent": "#087F87"
+}
